@@ -95,4 +95,4 @@ HAproxy должен балансировать только тот http-тра�
 
 При необходимости прикрепитe сюда скриншоты
 ![nginx_images.jpg](https://github.com/OshchepkovDP/Clustering-and-load-balancing-2-md/blob/main/img/nginx_images.jpg)
-
+![nginx_images2.jpg](https://github.com/OshchepkovDP/Clustering-and-load-balancing-2-md/blob/main/img/nginx_images2.jpg)
